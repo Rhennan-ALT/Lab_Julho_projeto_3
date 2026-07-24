@@ -43,6 +43,12 @@ src/
 
 ---
 
+## Links 
+
+figma: https://www.figma.com/site/4KqMyAvq3P9AF0x58mtCSK/modelagem-inicial-de-layout?node-id=0-1&p=f&t=DtBMEzYa4cnvF6MG-0
+
+---
+
 ## Status
 
 🚧 Projeto em desenvolvimento.
