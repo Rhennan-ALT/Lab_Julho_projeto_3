@@ -1,12 +1,17 @@
 # Mini RPG
 
-## Sobre o projeto
+## Sobre o Projeto
 
-Mini RPG é um projeto desenvolvido com JavaScript puro com foco no aprendizado de desenvolvimento Front-End.
+O **Mini RPG** é um projeto de estudo desenvolvido com **JavaScript puro (Vanilla JS)**, **HTML5** e **CSS3**, sem o uso de frameworks. 
 
-O projeto não tem como objetivo principal criar um jogo completo, mas sim servir como ambiente de estudo para aplicar conceitos aprendidos durante a jornada de desenvolvimento.
+Ele serve como um laboratório prático para aplicar conceitos do ecossistema Front-End em um contexto dinâmico e interativo. O desenvolvimento é iterativo: novas funcionalidades e 
+refatorações são adicionadas conforme me aprofundo em novos tópicos.
 
-A cada novo conteúdo estudado, novas funcionalidades serão adicionadas ao projeto.
+### Conceitos praticados no projeto:
+* Manipulação da DOM e eventos
+* Lógica de programação e estruturas de dados
+* Programação Orientada a Objetos (POO) ou Funcional
+* Gerenciamento de estado simples (vida, inventário, experiência)
 
 ---
 
