@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, sans-serif;
+}
+
+body {
+    background-color: #1e1e1e;
+    color: #f1f1f1;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 24px;
+    background-color: #2a2a2a;
+}
+
+header .logo {
+    width: 60px;
+    height: 60px;
+    background-color: #999;
+    border-radius: 8px;
+}
+
+header h1 {
+    flex: 1;
+    height: 24px;
+    background-color: #999;
+    border-radius: 4px;
+    color: transparent;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 16px;
+    padding: 16px;
+}
+
+#jogador {
+    background-color: #e0e0e0;
+    border-radius: 4px;
+    min-height: 500px;
+    padding: 16px;
+    color: #1e1e1e;
+}
+
+.area-central {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#inimigo {
+    background-color: #a3a3a3;
+    border-radius: 4px;
+    min-height: 300px;
+    padding: 16px;
+    color: #1e1e1e;
+}
+
+#log {
+    background-color: #e0e0e0;
+    border-radius: 4px;
+    min-height: 150px;
+    padding: 16px;
+    color: #1e1e1e;
+    overflow-y: auto;
+}
+
+#acoes {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    background-color: #3a3a3a;
+    padding: 16px;
+    border-radius: 4px;
+}
+
+#acoes button {
+    background-color: #555;
+    color: #f1f1f1;
+    border: none;
+    border-radius: 4px;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#acoes button:hover {
+    background-color: #666;
+}
+
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    #acoes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
