@@ -3,35 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projeto de Construção de Conhecimento</title>
+    <title>Mini RPG - Projeto de Construção de Conhecimento</title>
     <link rel="stylesheet" href="/mini-rpg/src/css/style.css">
 </head>
 
 <body>
-    
+
     <header>
         <h1>Mini RPG</h1>
     </header>
 
-    <main>
+    <main class="game-container">
 
-        <section>
-            <!-- Jogador -->
+        <!-- Área de batalha: jogador x inimigo lado a lado -->
+        <div class="battle-field">
+
+            <section id="jogador" class="personagem player">
+                <h2 class="nome">Herói</h2>
+                <img class="sprite" src="" alt="Sprite do jogador">
+                <div class="stats">
+                    <div class="hp-bar">
+                        <div class="hp-atual"></div>
+                    </div>
+                    <p><span class="hp-texto">100</span> / <span class="hp-max">100</span> HP</p>
+                    <p>Ataque: <span class="atk">10</span></p>
+                    <p>Defesa: <span class="def">5</span></p>
+                </div>
+            </section>
+
+            <section id="inimigo" class="personagem enemy">
+                <h2 class="nome">Inimigo</h2>
+                <img class="sprite" src="" alt="Sprite do inimigo">
+                <div class="stats">
+                    <div class="hp-bar">
+                        <div class="hp-atual"></div>
+                    </div>
+                    <p><span class="hp-texto">50</span> / <span class="hp-max">50</span> HP</p>
+                    <p>Ataque: <span class="atk">8</span></p>
+                    <p>Defesa: <span class="def">3</span></p>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Log de eventos da batalha -->
+        <section id="log" aria-live="polite">
+            <h2>Registro</h2>
+            <ul id="log-lista"></ul>
         </section>
 
-        <section>
-            <!-- Inimigo -->
-        </section>
-
-        <section>
-            <!-- Log -->
-        </section>
-
-        <section>
-            <!-- Ações -->
+        <!-- Ações do jogador -->
+        <section id="acoes">
+            <button id="btn-atacar" data-acao="atacar">Atacar</button>
+            <button id="btn-defender" data-acao="defender">Defender</button>
+            <button id="btn-item" data-acao="item">Usar Item</button>
+            <button id="btn-fugir" data-acao="fugir">Fugir</button>
         </section>
 
     </main>
+
     <script type="module" src="./src/js/personagens/personagem.js"></script>
 </body>
 </html>
